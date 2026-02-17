@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.ansose_13.twa",
+        "sha256_cert_fingerprints": ["69:ED:A2:42:C4:C6:EF:0D:44:6D:C3:8D:29:D5:A8:C5:50:DA:8A:3C:84:B3:2C:DC:FF:CE:C4:25:F7:FA:29:77"]
+      }
+    }]
